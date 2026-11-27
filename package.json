@@ -1,0 +1,14 @@
+{
+  "name": "album-dex",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Album Dex - álbum de cartas Pokémon TCG",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  }
+}
